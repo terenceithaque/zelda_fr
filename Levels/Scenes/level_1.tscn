@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://c3sw2t0cdh0bj"]
+
+[ext_resource type="PackedScene" uid="uid://bhfk6xu2hsgoa" path="res://Player/Scenes/player.tscn" id="1_12axb"]
+
+[node name="level_1" type="Node2D"]
+
+[node name="Player" parent="." instance=ExtResource("1_12axb")]
+
+[node name="Camera2D" type="Camera2D" parent="Player"]
+zoom = Vector2(2, 2)

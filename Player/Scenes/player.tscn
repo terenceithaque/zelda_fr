@@ -1,0 +1,22 @@
+[gd_scene load_steps=4 format=3 uid="uid://bhfk6xu2hsgoa"]
+
+[ext_resource type="Texture2D" uid="uid://bt4bg6shprvoj" path="res://Sprites/Player-rpg_hammer.png" id="1_4flbx"]
+[ext_resource type="Script" uid="uid://1jadosc08uts" path="res://Player/Scripts/player.gd" id="1_rg7kn"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sh265"]
+size = Vector2(13, 12)
+
+[node name="Player" type="CharacterBody2D"]
+script = ExtResource("1_rg7kn")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_4flbx")
+hframes = 12
+vframes = 10
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-0.5, 10)
+shape = SubResource("RectangleShape2D_sh265")
+debug_color = Color(0.7412018, 0.46579683, 0.036403213, 0.41960785)
+
+[node name="anim" type="AnimationPlayer" parent="."]
